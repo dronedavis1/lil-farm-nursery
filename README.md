@@ -42,7 +42,7 @@ These work as **final, permanent site media**, but they are stock photography, n
 
 This business has very little public information available online (no confirmed reviews, no existing website, minimal social presence), so several things in this site are intentionally general rather than invented:
 
-- **No founding story or "years in business" claim.** The About section describes Lil Farm honestly as "a small, local nursery... serving the Gaston, SC community" — confirm with the owner if there's a real story, founding year, or owner name worth adding.
+- **Owner name confirmed:** Brad — now named in the About section as owner/operator. **No founding story or "years in business" claim yet** — confirm with Brad if there's a real story or founding year worth adding.
 - **Reviews section is an honest "Reviews Coming Soon" placeholder** — no reviews were found online, so none were invented. Replace with real reviews once the business collects some (Google Business Profile is a good place to start driving them).
 - **Exact street address is not included** — only "Gaston, SC." Confirm the real address and add it to the Contact section and a map embed if desired.
 - **Hours are not listed** — the Contact section says "call ahead to confirm current hours." Add real hours once confirmed.
